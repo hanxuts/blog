@@ -1,0 +1,23 @@
+title: 纸上漫游
+name: 纸上漫游
+description: 记录想法、技术与日常。
+lang: zh-CN
+timezone: Asia/Shanghai
+url: ""
+baseurl: ""
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+
+nav:
+  - title: 首页
+    url: /
+  - title: 关于
+    url: /about/
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
