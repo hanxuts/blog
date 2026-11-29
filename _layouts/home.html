@@ -27,3 +27,6 @@ layout: default
     <p class="empty-state">还没有文章。把第一篇 Markdown 文件放进 <code>_posts</code> 文件夹吧。</p>
   {% endif %}
 </section>
+{% if site.posts.size > 0 %}
+  {% include article-toc.html %}
+{% endif %}
